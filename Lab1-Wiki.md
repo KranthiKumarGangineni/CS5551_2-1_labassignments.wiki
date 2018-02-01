@@ -27,3 +27,28 @@ Team Member 2 Contribution:
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Emulator_Hello_World.png)
 
+**5) Below Url have the code snippets from the android application**
+
+https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/tree/master/Lab-1%20Assignment/Source
+
+**6) Creating a repo for the Lab1 assignment**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/GitHubRepoCreation.PNG)
+
+**7) Opening the created repo in GitHub Desktop by cloning it**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Cloning_Lab_Ass1_Repo.png)
+
+**8) Created required directories Source and Documentation under Lab-1 Assignment, added some files under those folders as GitHub Desktop won't commit these directories without having any files**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Added_Source_Documentation_Folders.png)
+
+**9) Pushing the files to origin from GitHub Desktop**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Push_Origin.png)
+
+**10) Once the files are committed, it will be the same in GitHub Repo Url as well like below:**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Github_push_done.png)
+
+11)
