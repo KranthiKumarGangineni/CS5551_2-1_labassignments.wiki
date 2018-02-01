@@ -77,11 +77,11 @@ _**TASK3:**_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Boards.PNG)
 
-**16) Iteration1 Burn Down Chart **
+**16) Iteration1 BurnDown Chart**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration1.PNG)
 
-**17) Iteration2 Burn Down Chart**
+**17) Iteration2 BurnDown Chart**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration2.PNG)
 
