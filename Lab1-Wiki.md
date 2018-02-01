@@ -97,10 +97,10 @@ _**TASK4:**_
 
 **20) Contribution Chart**
 
-!()[]()
+!()[]
 
 _**TASK5:**_
 
 **20)  UML class diagram for Bank ATM is designed using Creately:**
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/BankATMUml.png)
