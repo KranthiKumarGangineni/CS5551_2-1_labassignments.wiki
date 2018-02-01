@@ -11,6 +11,8 @@ Team Member 2 Mail Id: lkbqc@mail.umkc.edu
 Team Member 2 Class Id : 14
 Team Member 2 Contribution: Created Iterations and Issues for Iterations, Pushing the changes via GitHub UI, UML class diagram, Burndown chart for few Iterations.
 
+Lab1 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab1-Wiki
+
 _**TASK1:**_
 
 **1) Creating a "Hello World" project using Android Studio**
