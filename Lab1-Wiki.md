@@ -4,7 +4,7 @@ Team Id : 2-1
 Team Member 1: Kranthi Kumar Gangineni
 Team Member 1 Mail Id: kgh68@mail.umkc.edu
 Team Member 1 Class Id : 6
-Team Member 1 Contribution: 
+Team Member 1 Contribution: Creating Android App,
 
 Team Member 2 : 
 Team Member 2 Mail Id: 
@@ -94,6 +94,10 @@ _**TASK4:**_
 **19) Kept all the screenshots of Iteration Burndown charts and Others in Documentation folder and pushed them to origin using GitHub Desktop.**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/DocumentsFilesCommit.png)
+
+**20) Contribution Chart**
+
+!()[]()
 
 _**TASK5:**_
 
