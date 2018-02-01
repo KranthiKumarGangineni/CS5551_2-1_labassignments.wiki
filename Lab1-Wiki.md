@@ -57,46 +57,46 @@ _**TASK2:**_
 
 _**TASK3:**_
 
-11) Creating a Milestone for creating Issues under Milestone
+**11) Creating a Milestone for creating Issues under Milestone**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/MileStone1.PNG)
 
-12) Creating a Issue under Milestone1 that is created.
+**12) Creating a Issue under Milestone1 that is created.**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Milestone1-Issue1.PNG)
 
-13) Same way other issues are created for Iteration1.
+**13) Same way other issues are created for Iteration1.**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/IssuesForIteration1.PNG)
 
-14) Same way 2 other iterations are created having few issues linked to them.
+**14) Same way 2 other iterations are created having few issues linked to them.**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/AllIssues.PNG)
 
-15) Boards representation after closing few tasks and changing their status from one to another
+**15) Boards representation after closing few tasks and changing their status from one to another**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Boards.PNG)
 
-16) Iteration1 Burn Down Chart 
+**16) Iteration1 Burn Down Chart **
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration1.PNG)
 
-17) Iteration2 Burn Down Chart
+**17) Iteration2 Burn Down Chart**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration2.PNG)
 
-18) Iteration3 BurnDown chart
+**18) Iteration3 BurnDown chart**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration3.PNG)
 
 _**TASK4:**_
 
-19) Kept all the screenshots of Iteration Burndown charts and Others in Documentation folder and pushed them to origin using GitHub Desktop.
+**19) Kept all the screenshots of Iteration Burndown charts and Others in Documentation folder and pushed them to origin using GitHub Desktop.**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/DocumentsFilesCommit.png)
 
 _**TASK5:**_
 
-20)  UML class diagram for Bank ATM is designed using Creately:
+**20)  UML class diagram for Bank ATM is designed using Creately:**
 
 ![]()
