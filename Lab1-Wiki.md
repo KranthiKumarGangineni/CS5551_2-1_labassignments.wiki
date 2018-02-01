@@ -11,3 +11,6 @@ Team Member 2 Mail Id:
 Team Member 2 Class Id : 
 Team Member 2 Contribution: 
 
+**1) Creating a "Hello World" project using Android Studio**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Create_Android_Project.png)
