@@ -11,6 +11,8 @@ Team Member 2 Mail Id:
 Team Member 2 Class Id : 
 Team Member 2 Contribution: 
 
+_**TASK1:**_
+
 **1) Creating a "Hello World" project using Android Studio**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Create_Android_Project.png)
@@ -30,6 +32,8 @@ Team Member 2 Contribution:
 **5) Below Url have the code snippets from the android application**
 
 https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/tree/master/Lab-1%20Assignment/Source
+
+_**TASK2:**_
 
 **6) Creating a repo for the Lab1 assignment**
 
@@ -51,6 +55,8 @@ https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/tree/master/L
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Github_push_done.png)
 
+_**TASK3:**_
+
 11) Creating a Milestone for creating Issues under Milestone
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/MileStone1.PNG)
@@ -67,4 +73,30 @@ https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/tree/master/L
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/AllIssues.PNG)
 
-15) 
+15) Boards representation after closing few tasks and changing their status from one to another
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Boards.PNG)
+
+16) Iteration1 Burn Down Chart 
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration1.PNG)
+
+17) Iteration2 Burn Down Chart
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration2.PNG)
+
+18) Iteration3 BurnDown chart
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Iteration3.PNG)
+
+_**TASK4:**_
+
+19) Kept all the screenshots of Iteration Burndown charts and Others in Documentation folder and pushed them to origin using GitHub Desktop.
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/DocumentsFilesCommit.png)
+
+_**TASK5:**_
+
+20)  UML class diagram for Bank ATM is designed using Creately:
+
+![]()
