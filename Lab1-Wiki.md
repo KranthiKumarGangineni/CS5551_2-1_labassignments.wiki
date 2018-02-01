@@ -97,7 +97,7 @@ _**TASK4:**_
 
 **20) Contribution Chart**
 
-!()[]
+!()[https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/ContributionChart.PNG]
 
 _**TASK5:**_
 
