@@ -6,9 +6,9 @@ Team Member 1 Mail Id: kgh68@mail.umkc.edu
 Team Member 1 Class Id : 6
 Team Member 1 Contribution: Creating Android App,Creating New Repo and creating folders,Closing the Issues using Zenhub, UML class diagram, Burndown chart for few Iterations.
 
-Team Member 2 : 
-Team Member 2 Mail Id: 
-Team Member 2 Class Id : 
+Team Member 2 : Linga Sai Yuvesh Venketa Kotiala
+Team Member 2 Mail Id: lkbqc@mail.umkc.edu
+Team Member 2 Class Id : 14
 Team Member 2 Contribution: Created Iterations and Issues for Iterations, Pushing the changes via GitHub UI, UML class diagram, Burndown chart for few Iterations.
 
 _**TASK1:**_
