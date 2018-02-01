@@ -51,4 +51,20 @@ https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/tree/master/L
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Github_push_done.png)
 
-11)
+11) Creating a Milestone for creating Issues under Milestone
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/MileStone1.PNG)
+
+12) Creating a Issue under Milestone1 that is created.
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/Milestone1-Issue1.PNG)
+
+13) Same way other issues are created for Iteration1.
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/IssuesForIteration1.PNG)
+
+14) Same way 2 other iterations are created having few issues linked to them.
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-1%20Assignment/Documentation/AllIssues.PNG)
+
+15) 
