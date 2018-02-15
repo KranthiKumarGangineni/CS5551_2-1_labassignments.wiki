@@ -104,24 +104,21 @@ On Successful SignIn, emailId from LocalStorage will be read and displayed in th
 
 Code Snippet:
 
-`$(function() {`
-        `// Hiding errors first`
-        `$("#inputError").hide();`
+`$(function() {
+        // Hiding errors first
+        $("#inputError").hide();
 
-        `// Setting Greeting for Signed In user`
-        `var signedInUser = null;`
-        `var loginEmail = localStorage.getItem("emailId");`
-        `if("gmailId" in localStorage){`
-            `signedInUser = localStorage.getItem("gmailId");`
-        `} else if(loginEmail != null){`
-            `signedInUser = loginEmail;`
-        `} else {`
-            `signedInUser = "Guest";`
-        `}`
-        `var greeting = "Hi, "+signedInUser;`
-        `$("#homePage").html(greeting);`
+        // Setting Greeting for Signed In user
+        var signedInUser = null;
+        var loginEmail = localStorage.getItem("emailId");
+        if("gmailId" in localStorage){
+            signedInUser = localStorage.getItem("gmailId");
+        } else if(loginEmail != null){
+            signedInUser = loginEmail;
+        } else {
+            signedInUser = "Guest";
+        }
+        var greeting = "Hi, "+signedInUser;
+        $("#homePage").html(greeting);
 
-    `});`
-
-
-
+    });`
