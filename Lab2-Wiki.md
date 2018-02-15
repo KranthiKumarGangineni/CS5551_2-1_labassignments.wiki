@@ -79,10 +79,49 @@ On Click of SignIn, a Popup will be opened which will ask for Authentication:
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/OnSignInClick.PNG)
 
 
-_**10) An alert message is given on Successful SignIn with the Logged In email of Google user.**_
+_**10) Code Snippets of Importing Required script tags and using JS file which I created for Google Authentication.**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/GoogleScript.PNG)
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/ImportingReqGoogleAndOtherScripts.PNG)
+
+_**11) An alert message is given on Successful SignIn with the Logged In email of Google user.**_
 
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/AlertOnSuccesfulSignIn.PNG)
 
 
-11) 
+_**12) Greeting on Signing In succesfully,**_
+
+On Successful SignIn, emailId from LocalStorage will be read and displayed in the greeting like below.
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/Greeting.PNG)
+
+
+
+Code Snippet:
+
+`$(function() {`
+        `// Hiding errors first`
+        `$("#inputError").hide();`
+
+        `// Setting Greeting for Signed In user`
+        `var signedInUser = null;`
+        `var loginEmail = localStorage.getItem("emailId");`
+        `if("gmailId" in localStorage){`
+            `signedInUser = localStorage.getItem("gmailId");`
+        `} else if(loginEmail != null){`
+            `signedInUser = loginEmail;`
+        `} else {`
+            `signedInUser = "Guest";`
+        `}`
+        `var greeting = "Hi, "+signedInUser;`
+        `$("#homePage").html(greeting);`
+
+    `});`
+
+
+
