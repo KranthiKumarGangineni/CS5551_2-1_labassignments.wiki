@@ -103,8 +103,8 @@ On Successful SignIn, emailId from LocalStorage will be read and displayed in th
 
 
 Code Snippet:
-
-`$(function() {
+`
+$(function() {
         // Hiding errors first
         $("#inputError").hide();
 
