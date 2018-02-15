@@ -73,6 +73,16 @@ _**9) Google Oauth2 Sign-In is used for Signing In with Email**_
 
 Client Id is generated in Google and used in Application.
 
-On Click of SingIn, a Popup will be opened which will ask for Authentication:
+On Click of SignIn, a Popup will be opened which will ask for Authentication:
 
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/OnSignInClick.PNG)
+
+
+_**10) An alert message is given on Successful SignIn with the Logged In email of Google user.**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/AlertOnSuccesfulSignIn.PNG)
+
+
+11) 
