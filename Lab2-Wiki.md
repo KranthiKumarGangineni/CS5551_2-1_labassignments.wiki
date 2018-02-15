@@ -32,3 +32,9 @@ Lab1 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wi
 _**1) Login/Registration UI along with OAUTH:**_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/LoginUI.PNG)
+
+
+_**2) If No Email, Password are given in UI:**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/ErrorScenario.PNG)
