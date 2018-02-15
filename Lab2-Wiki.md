@@ -107,6 +107,7 @@ Code Snippet:
 `$(function() {
         $("#inputError").hide();
         // Setting Greeting for Signed In user
+
         var signedInUser = null;
         var loginEmail = localStorage.getItem("emailId");
         if("gmailId" in localStorage){
