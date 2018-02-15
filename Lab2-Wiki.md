@@ -55,4 +55,12 @@ _**5) On Succesful Registration**_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/SuccesfulRegistration.PNG)
 
-_**5) Html5 LocalStorage is used to Store the Registered details and will be validated when User tries to Login to the Application with Credentials.**_
+_**6) Html5 LocalStorage is used to Store the Registered details and will be validated when User tries to Login to the Application with Credentials.**_
+
+
+_**7) If Invalid Login Details are given**_
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/InvalidLogin.PNG)
+
+
+8) 
