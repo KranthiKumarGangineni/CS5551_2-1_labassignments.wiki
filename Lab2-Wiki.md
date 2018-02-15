@@ -63,4 +63,16 @@ _**7) If Invalid Login Details are given**_
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/InvalidLogin.PNG)
 
 
-8) 
+**_8) Code Snippet of Login Verification where LocalStorage check will happen_**
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/LoginVerficationSnippet.PNG)
+
+
+
+_**9) Google Oauth2 Sign-In is used for Signing In with Email**_
+
+Client Id is generated in Google and used in Application.
+
+On Click of SingIn, a Popup will be opened which will ask for Authentication:
+
+
