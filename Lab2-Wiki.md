@@ -102,6 +102,8 @@ On Successful SignIn, emailId from LocalStorage will be read and displayed in th
 
 
 
+Setting greetings Mail like below based on localstorage:
+
 Code Snippet:
 
 `$(function() {
@@ -121,3 +123,18 @@ Code Snippet:
         $("#homePage").html(greeting);
 
     });`
+
+
+
+_**13) Main UI:**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/MainUI.png)
+
+
+4 Main things in UI:
+
+**a) Home Page:** 
+
+It is displayed above. As explained it is a MashUp of Google Knowledge Graph API and FacePlus API.
+So,how it's gonna work is -> You search for Some text which will call Knowledge Graph API -> If records are there, it will display you some record -> A Panel will be displayed with a Image -> Next to Image a Face Detection button is present -> On Click of this, faceplus API will be called -> It will fetch Gender, Age, Ethnicity of the Image which will be displayed in another panel.
