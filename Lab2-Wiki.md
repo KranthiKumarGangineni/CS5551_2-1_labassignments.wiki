@@ -38,3 +38,21 @@ _**2) If No Email, Password are given in UI:**_
 
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/ErrorScenario.PNG)
+
+
+_**3) If Registration button is clicked with a wrong email Id format**_
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/RegisteringWithInvalidEmail.png)
+
+
+_**4) Code Snippet when Registration button is Clicked with Validations and LocalStorage (To Store Credentials).**_
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/RegsitrationSnippet.PNG)
+
+
+_**5) On Succesful Registration**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/SuccesfulRegistration.PNG)
+
+_**5) Html5 LocalStorage is used to Store the Registered details and will be validated when User tries to Login to the Application with Credentials.**_
