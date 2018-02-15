@@ -102,12 +102,10 @@ On Successful SignIn, emailId from LocalStorage will be read and displayed in th
 
 
 
-`Code Snippet:
+Code Snippet:
 
-$(function() {
-        // Hiding errors first
+`$(function() {
         $("#inputError").hide();
-
         // Setting Greeting for Signed In user
         var signedInUser = null;
         var loginEmail = localStorage.getItem("emailId");
