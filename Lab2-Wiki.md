@@ -24,7 +24,7 @@ Team Member 2 Mail Id: lkbqc@mail.umkc.edu
 Team Member 2 Class Id : 14
 
 
-Team Member 2 Contribution: 
+Team Member 2 Contribution: About and Contact Pages, Mashup page
 
 Lab1 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab2-Wiki
 
@@ -168,3 +168,51 @@ So,how it's gonna work is -> You search for Some text which will call Knowledge 
 
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/FaceDetectionCodeSnippet.PNG)
+
+
+**Error Scenario if no records fetched from Knowledge Search API**
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/IfNoKnowledgeGraphDetailseRROR.PNG)
+
+
+**b) About Project**
+
+**_UI (Developed with Bootstrap):_**
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/AboutProject.png)
+
+
+_**Code Snippet:**_
+
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/ProjectInfoCode.PNG)
+
+
+
+_**c) Contact Info**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/ContactInfo.png)
+
+
+
+_**Code Snippet:**_
+
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/MembersInfo.PNG)
+
+
+_**d) SignOut**_
+
+
+Signing-Out will signout from Gmail/Login and get's you back to Login Page again.
+
+
+_**5) JsLint check**_
+
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/JsLintCheck.PNG)
