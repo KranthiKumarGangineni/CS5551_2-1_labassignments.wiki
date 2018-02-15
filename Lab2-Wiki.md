@@ -29,4 +29,6 @@ Team Member 2 Contribution:
 Lab1 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab2-Wiki
 
 
-1) Login UI
+_**1) Login/Registration UI along with OAUTH:**_
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-2%20Assignment/Documentation/LoginUI.PNG)
