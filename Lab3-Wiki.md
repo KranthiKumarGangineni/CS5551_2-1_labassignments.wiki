@@ -95,7 +95,8 @@ Copied a Image from Local and pasted in “drawable” folder and used that in a
     `android:hint="Password"`
     `android:inputType="textPassword" />`
 
-**d) Now creating Image Assets for Username and Password Textboxes by **
+**d) Now creating Image Assets for Username and Password Textboxes by**
+
 _Right Click on ‘drawable’ folder --> New --> Image Asset --> Select ‘Action Bar and Tab Icons’ under ‘Icon Type’ dropdown --> Click on ‘Clip Art’ Image  [Set Padding to 15%]_
 
 Then we can search for Required images and add them which will be created under drawable folder.
@@ -199,26 +200,33 @@ _Adding Activity:_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddingActivity.PNG)
 
-_We need to need our facebook_appId, facebook login protocol scheme in our application. Added them as below in strings.xml_
+_We need to add our facebook_appId, facebook login protocol scheme in our application. Added them as below in strings.xml_
 ***
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddInStringsXml.PNG)
 
 
-Adding below JAR in gradle.app,
+_Adding below JAR in gradle.app,_
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddGradleProjectJar.PNG)
 
-As per Facebook change log, latest version Is 4.30.0:
+_As per Facebook change log, latest version Is 4.30.0:_
+***
 
- 
-Adding below lines of code in Login. Activity xml :
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookChangeLogVersion.PNG)
 
- 
+_Adding below lines of code in Login.Activity xml_
+***
 
-Made changes in JAVA:
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginXmlAddCode.PNG)
 
-Initialization of CallbackManager is done which is used for Facebook Authentication 
- 
+**Made changes in JAVA:**
+***
+Initialization of CallbackManager is done which is used for Facebook Authentication:
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookJavaInitilization.PNG)
+
 Created a method loginWithFacebook, which is called and uses LoginManager to see the login result.
 It have 3 methods that are overrided,
 a)	onSuccess  If the facebook login is Successful, this method is called.
