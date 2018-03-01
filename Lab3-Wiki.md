@@ -288,77 +288,80 @@ By Clicking Continue,
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookUserAlreadyExists.PNG)
 
-3) Now, Developing Register Activity, On Register Button click in Login Screen.
+***
+**3) Now, Developing Register Activity, On Register Button click in Login Screen.**
+***
 
-a) Registration Screen is comprised of fields  Username, Email Address, Password, Confirm Password, Login Button, Register Button, Reset Button.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+_a) Registration Screen is comprised of fields --> Username, Email Address, Password, Confirm Password, Login Button, Register Button, Reset Button._
 
 UI:
- 
 
-Registration Text  Welcome Message
-EditText Fields  Mandatory fields for Registration
-Reset  To reset all the fields to empty
-Register  Registration of user.
-Login  To navigate to Login page.
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegistrationScreenUIXml.PNG)
 
 
 
-Code Snippet:
-
- 
-
-JAVA Code:
-
-On Reset  Fields should be Resetted.
-public void resetfields(View view) {
-    regUserName.setText("");
-    regEmailAddress.setText("");
-    regPassword.setText("");
-    regConfirmPassword.setText("");
-    regMessage.setText("");
-    regMessage.setVisibility(View.INVISIBLE);
-}
-
-Login Click  Redirect to Login Page will happen.
-Register Button Click  
-We will be doing below validations on click of Register…
- 
+`Registration Text -> Welcome Message`
+`EditText Fields -> Mandatory fields for Registration`
+`Reset -> To reset all the fields to empty`
+`Register -> Registration of user.`
+`Login -> To navigate to Login page.`
 
 
-Register UI in Emulator:
+_Code Snippet:_
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegXmlCodeSnippet.PNG)
 
-Fields Empty:
- 
+**Register UI in Emulator:**
+***
 
-Email Format Invalid:
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegisterUI.PNG)
 
-Passwords Mismatch:
- 
+**JAVA Code:**
+***
+
+**On Reset -> Fields should be Resetted.**
+***
+
+`public void resetfields(View view) {`
+    `regUserName.setText("");`
+    `regEmailAddress.setText("");`
+    `regPassword.setText("");`
+    `regConfirmPassword.setText("");`
+    `regMessage.setText("");`
+    `regMessage.setVisibility(View.INVISIBLE);`
+`}`
+
+**Login Click -> Redirect to Login Page will happen.**
+**Register Button Click -> We will be doing below validations on click of Register**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegisterClickErrorValidations.PNG)
+
+**Fields Empty:**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegFieldsEmptyError.PNG)
+
+**Email Format Invalid:**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegInvalidEmailFormatError.PNG)
+
+**Passwords Mismatch:**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegPasswordError.PNG)
+
+**Password Length Validation:**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegPasswordLengthValidation.PNG)
 
 
-Password Length Validation:
+**4) Firebase Authentication Storage:**
+***
 
- 
-
-
-4)	Firebase Authentication Storage:
 Now, using Firebase Authentication we will be storing the Email Id and Password of the users who tries to register to this Application.
 & When tried to login with the registered credentials we will be allowing the user to see the HomeActivity that is created.
 
