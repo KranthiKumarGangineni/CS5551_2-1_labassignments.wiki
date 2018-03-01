@@ -228,59 +228,69 @@ Initialization of CallbackManager is done which is used for Facebook Authenticat
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookJavaInitilization.PNG)
 
 Created a method loginWithFacebook, which is called and uses LoginManager to see the login result.
+
 It have 3 methods that are overrided,
-a)	onSuccess  If the facebook login is Successful, this method is called.
-b)	onCancel  If user prompts to stop the login, this method will be called, so showing a Text message here to say that user cancelled the login.
-c)	onError  If any exception occurred, we will showing the reason for the error in UI.
+a) onSuccess --> If the facebook login is Successful, this method is called.
+b) onCancel --> If user prompts to stop the login, this method will be called, so showing a Text message here to say that user cancelled the login.
+c) onError --> If any exception occurred, we will showing the reason for the error in UI.
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginJava.PNG)
 
-Using GraphRequest to get the Username from Facebook,
-First we will be setting Read Permissions to Facebook, and we will use Graph Request to fetch the username alone from the JSON. Once GraphRequest is completed, we will set the Username to Intent and we will start a Redirect Activity to HomeActivity.
+
+**Using GraphRequest to get the Username from Facebook,**
+
+_First we will be setting Read Permissions to Facebook, and we will use Graph Request to fetch the username alone from the JSON. Once GraphRequest is completed, we will set the Username to Intent and we will start a Redirect Activity to HomeActivity._
+
 If any exception occurred, we will be showing a Text with Error.
- 
 
-UI look:
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginJava.PNG)
 
-On Login with Facebook Click:
- 
+**UI look:**
+***
 
-Giving Credentials:
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAndroidLoginUI.PNG)
 
- 
+**On Login with Facebook Click:**
+***
 
-On Login Click, (I have a Security check where I need to enter security code), it prompted me to enter security code:
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginOnAuth.PNG)
 
- 
+**Giving Credentials:**
+***
 
-On Successful Code Submission,
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginCred.PNG)
 
- 
+**On Login Click, (I have a Security check where I need to enter security code), it prompted me to enter security code:**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookCodeGenForMyId.PNG)
+
+**On Successful Code Submission,Asking for Authentication**
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookPermissions.PNG)
+
 By Clicking Continue,
 
-We can be able to login to Home Activity Successfully for which the Developed UI will look like below,
+**We can be able to login to Home Activity Successfully for which the Developed UI will look like below,**
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/HomeActivityFbGreeting.PNG)
 
-On Clicking Not Now/Cancelled, a message will be thrown like below:
+**On Clicking Not Now/Cancelled, a message will be thrown like below:**
+***
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookLoginCancelled.PNG)
 
- 
+**If Facebook User already exists and Opened app again, then Instead of showing Login Page again we will be leading the user to Home Activity using below code in LoginActivity.**
+***
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookUserAlreadyExists.PNG)
 
+3) Now, Developing Register Activity, On Register Button click in Login Screen.
 
-
-
-
-
-If Facebook User already exists and Opened app again, then Instead of showing Login Page again we will be leading the user to Home Activity using below code in LoginActivity.
-
- 
-
-3)	Now, Developing Register Activity, On Register Button click in Login Screen.
-
-a)	Registration Screen is comprised of fields  Username, Email Address, Password, Confirm Password, Login Button, Register Button, Reset Button.
+a) Registration Screen is comprised of fields  Username, Email Address, Password, Confirm Password, Login Button, Register Button, Reset Button.
 
 
 
