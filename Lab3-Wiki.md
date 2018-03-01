@@ -362,113 +362,130 @@ _Code Snippet:_
 **4) Firebase Authentication Storage:**
 ***
 
-Now, using Firebase Authentication we will be storing the Email Id and Password of the users who tries to register to this Application.
-& When tried to login with the registered credentials we will be allowing the user to see the HomeActivity that is created.
+_Now, using Firebase Authentication we will be storing the Email Id and Password of the users who tries to register to this Application & When tried to login with the registered credentials we will be allowing the user to see the HomeActivity that is created._
 
 Now, Into the Configurations….
-Under Tools  Firebase
-We will be configuring for Realtime Database setup which will import all the Required JAR’s for us.
 
+Under Tools --> Firebase
+***
+
+_We will be configuring for Realtime Database setup which will import all the Required JAR’s for us._
+***
+
+![]()
+
+_We need to connect our App to Firebase first,_
+***
+
+![]()
+
+_JAR dependencies:_
+***
+
+![]()
+
+_Once app is created for our gmail account, we need to do few changes like below_
+***
+
+![]()
+
+_Enable Sign-In for required Authentication,_
+***
+
+![]()
+
+_We need to change Rules for Real Time Database:_
+***
+
+![]() 
+
+_Once Configurations are done, _
+_Below JAR is added in gradle.app,_
+***
+
+`compile 'com.google.firebase:firebase-auth:11.0.4'`
+
+**Then, Code changes are made like below in Login and Registration activities.**
+***
+
+_**Registration:**_
  
-
-We need to connect our App to Firebase first,
- 
- 
-
-JAR dependencies…
-
- 
-
-Once app is created for our gmail account, we need to do few changes like below..
-
- 
-
-Enable Sign-In for required Authentication,
-
- 
-
-We need to change Rules for Real Time Database,
-
- 
-
-Once Configurations are done, 
-Below JAR is added in gradle.app,
-
-compile 'com.google.firebase:firebase-auth:11.0.4'
-
-
-Then,
-Code changes are made like below in Login and Registration activities…
-
-Registration:
- 
-We will be using firebaseAuth createUserWithEmailAndPassword method to register the user. 
+We will be using firebaseAuth "createUserWithEmailAndPassword" method to register the user. 
 A progress dialog will be shown when registering the user and hidden later.
 Toast is made to say whether Registration is successful or not.
+
+
 
 Login:
  
 We will be using FirebaseAuth signIn method to check if the user exist or not.
 If Task is Successful, we will be Login to HomeActivity. Else, error message will be thrown.
 
-Registering a New User with Firebase:
+**Registering a New User with Firebase:**
+***
 
+![]()
+
+**Once Registration is done…**
+***
+
+![]()
+
+**If user already exists…**
+***
  
-Once Registration is done…
+![]()
 
- 
+**Data in Firebase Console…**
+***
 
-If user already exists…
+![]()
 
- 
+**Now, we will try to Login with the Registered User,**
+***
 
+![]()
 
-Data in Firebase Console…
+**After Successful Login,**
+***
 
- 
+![]()
 
-Now, we will try to Login with the Registered User,
+**If Unsuccessful Login,**
+***
 
- 
-
-After Successful Login,
-
- 
-
-If Unsuccessful Login,
-
- 
+![]()
 
 
+***
+**TASK2 : Using SmartPhone Feature and Machine Learning API [Involves taking Picture and using Picture for Visual Recognition]**
+***
 
-
-
-
-
-
-----------------------------------------------------------------------------------------------------------------------------------------
-		TASK 2 & TASK 4 : Machine Learning API for HomeActivity
-------------------------------------------------------------------------------------------------------------------------------------------
-
-For these tasks we will be using Smartphone Camera Feature for Capturing an Image and using that Image we will use Watson Visual Recognition API to detect the Image which we have Taken….
+_For these tasks we will be using Smartphone Camera Feature for Capturing an Image and using that Image we will use Watson Visual Recognition API to detect the Image which we have Taken_
 
 Firstly, Setup for Camera…
 
-1)	Camera:
-Adding Permissions for Camera, 
+**1) Camera:**
+***
 
- 
+_Adding Permissions for Camera, _
+***
 
-Home Activity Xml (Part of the code) is shown below,
- 
+![]()
 
-In this for Take a Picture,we have a OnClick function for which we will have interaction with JAVA…
+_Home Activity Xml (Part of the code) is shown below,_
+***
 
-// On Click of Take Picture...
-public void takePicture(View view) {
-    // To take Picture..
-    cameraHelper.dispatchTakePictureIntent();
-}
+![]()
+
+_In this for Take a Picture,we have a OnClick function for which we will have interaction with JAVA_
+***
+
+`// On Click of Take Picture...`
+`public void takePicture(View view) {`
+    `// To take Picture..`
+    `cameraHelper.dispatchTakePictureIntent();`
+`}`
 
 
 Where CameraHelper is initialized in “onCreate” method.
@@ -476,41 +493,45 @@ Where CameraHelper is initialized in “onCreate” method.
 In the app run, it will ask for Permissions first when the Button is clicked, then only we can be able to take pictures..
 Now, into Watson API part where we gonna use this image to show in UI and use it to get Visual Recognition details.
 
-First, Configurations…
+**First, Configurations**
+***
+
 We should generate API key first using Watson Visual Recognition
 
- 
+![]()
 
 API key is added in ‘strings.xml’
 
-<!-- Watson Vision API Key -->
-<string name="watson_api_key">6c1238ee9b590598c213c40a5fb69634ed7d87af</string>
+`<!-- Watson Vision API Key -->`
+`<string name="watson_api_key">6c1238ee9b590598c213c40a5fb69634ed7d87af</string>`
 
 
-This key will be used in JAVA.
-Adding Required JARs in gradle.app
- 
+This key will be used in JAVA. Adding Required JARs in gradle.app
 
-Into Coding now…
-First we will Instantiate the Required class (VisualRecognition) in our case.
 
- 
+_Into Coding now_
+***
 
-Now we need to show the Image on UI and get the visual recognition details…
+_First we will Instantiate the Required class (VisualRecognition) in our case._
 
-// Extracting Picture in form of BitMap Object
-final Bitmap bitmap = cameraHelper.getBitmap(resultCode);
-final File file = cameraHelper.getFile(resultCode);
+![]()
 
-// Setting the Preview
-ImageView imageView = findViewById(R.id.imagepreview);
-imageView.setImageBitmap(bitmap);
+Now we need to show the Image on UI and get the visual recognition details
 
-Using above code to get the BitMap and File once the Picture is Take.
-BitMap is set to the ImageView to show it on UI..
+`// Extracting Picture in form of BitMap Object`
+`final Bitmap bitmap = cameraHelper.getBitmap(resultCode);`
+`final File file = cameraHelper.getFile(resultCode);`
 
-Below is the main code to fetch the Visual Recognition Details:
- 
+`// Setting the Preview`
+`ImageView imageView = findViewById(R.id.imagepreview);`
+`imageView.setImageBitmap(bitmap);`
+
+Using above code to get the BitMap and File once the Picture is Take.BitMap is set to the ImageView to show it on UI..
+
+_Below is the main code to fetch the Visual Recognition Details:_
+***
+
+![]()
 
 Passing the Image to classify method in code to fetch the details from Image.
 “ImageClassification” works on multiple images at a time, as we are currently working only on 1 Image,we will be using “.get(0)”
@@ -518,38 +539,35 @@ Passing the Image to classify method in code to fetch the details from Image.
 Looping Visual Class Objects and displaying the names of only whose score is > 70% and displaying the output finally.
 If no data found, then a message will be thrown as shown above.
 
-Running the HomeActivity in Android Smartphone gave below outputs:
+_**Running the HomeActivity in Android Smartphone gave below outputs:**_
 
-After logging in 
-On Click of ‘Take a Picture’ 
+_After logging in --> On Click of ‘Take a Picture’ -->_
 
- 
-
+![]()
 
 
- 
+_Taking Picture after allowing Access -->_
+
+![]()
+
+_On Click of ‘Ok’ --> Image taken is read by Watson Visual Recognition and details of the Image are showed as below._
+***
+
+![]()
+
+***
+TASK 3: Others
+***
+
+1) Created all the activities properly with proper backgrounds and Validations.
+2) Used Firebase Authentication, Watson Visual Recognition API, Camera access..
+3) Transitions are properly present between:
+Login -> Register page
+Register -> Login Page
+Login -> Home Page
+HomePage -> Login Page [Using LOGOUT button]
 
 
-Taking Picture after allowing Access 
- 
-On Click of ‘Ok’  Image taken is read by Watson Visual Recognition and details of the Image are showed as below.
-
- 
-Task 5 :
-Created all the activities properly with proper backgrounds and Validations.
-Used Firebase Authentication, Watson Visual Recognition API, Camera access..
-
-Transitions are properly present between Login  Register page
-Register  Login Page
-Login  Home Page
-HomePage  Login Page [Using LOGOUT button]
-
- 
 Bibliography: https://developers.facebook.com/docs/facebook-login/android
 https://www.youtube.com/watch?v=0NFwF7L-YA8
 https://www.ibm.com/blogs/watson/2017/04/build-unique-visual-recognition-apps-watson-4-easy-ways-get-started/
-
-
-
-
- 
