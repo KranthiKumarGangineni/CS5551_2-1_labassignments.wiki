@@ -26,4 +26,4 @@ Team Member 2 Class Id : 14
 
 Team Member 2 Contribution: 
 
-Lab3 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab3-Wiki
+Lab3 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab-3-Wiki
