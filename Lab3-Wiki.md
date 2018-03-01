@@ -173,27 +173,36 @@ Error Scenario in Emulator if Login is clicked with Empty Fields:
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/LoginEmptyErrorRunningInEmulator.PNG)
 
-i) Now adding “Facebook” SignIn using Oauth 2.0
-Reference: https://developers.facebook.com/ 
-LogIn to the above site, Created a Application and we need to select a Platform to which we will use this FaceBook login,
+**i) Now adding “Facebook” SignIn using Oauth 2.0**
 
- 
+Reference: https://developers.facebook.com/ 
+
+LogIn to the above site, Created a Application and we need to select a Platform to which we will use this FaceBook login,
+***
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddingPlatform.PNG)
 
 Once platform is added, Adding Required things like below,
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAndroidChanges.PNG)
 
 Key Hashes will be from Gradle by running ‘report’, SHA1 value needs to be copied from this to above ScreenShot mentioned.
+***
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookKeyHashes.PNG)
 
-Once the configuration is done, we need to follow below steps,
-Adding Activity:
- 
 
-We need to need our facebook_appId, facebook login protocol scheme in our application. Added them as below in strings.xml..
+_**Once the configuration is done, we need to follow below steps,**_
 
- 
+_Adding Activity:_
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddingActivity.PNG)
+
+_We need to need our facebook_appId, facebook login protocol scheme in our application. Added them as below in strings.xml_
+***
+
+
 
 Adding below JAR in gradle.app,
 
