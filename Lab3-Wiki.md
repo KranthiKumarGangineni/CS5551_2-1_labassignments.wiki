@@ -396,7 +396,7 @@ _We need to change Rules for Real Time Database:_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseChangeRules.PNG) 
 
-_Once Configurations are done, _
+_Once Configurations are done,_
 _Below JAR is added in gradle.app,_
 ***
 
