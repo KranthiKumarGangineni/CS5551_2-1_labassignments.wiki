@@ -26,7 +26,7 @@ Team Member 2 Class Id : 14
 
 Team Member 2 Contribution: About and Contact Pages, Mashup page
 
-Lab1 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab2-Wiki
+Lab2 Wiki: https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab2-Wiki
 
 
 _**1) Login/Registration UI along with OAUTH:**_
