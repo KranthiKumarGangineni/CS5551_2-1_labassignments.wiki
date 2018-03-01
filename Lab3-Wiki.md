@@ -372,32 +372,29 @@ Under Tools --> Firebase
 _We will be configuring for Realtime Database setup which will import all the Required JAR’s for us._
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseConnection.png)
 
 _We need to connect our App to Firebase first,_
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseCreatingProject.png)
 
 _JAR dependencies:_
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseAddingRealTimeDatabase.png)
 
 _Once app is created for our gmail account, we need to do few changes like below_
-***
-
-![]()
 
 _Enable Sign-In for required Authentication,_
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseEnableSignInForEmail.PNG)
 
 _We need to change Rules for Real Time Database:_
 ***
 
-![]() 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseChangeRules.PNG) 
 
 _Once Configurations are done, _
 _Below JAR is added in gradle.app,_
@@ -414,47 +411,49 @@ We will be using firebaseAuth "createUserWithEmailAndPassword" method to registe
 A progress dialog will be shown when registering the user and hidden later.
 Toast is made to say whether Registration is successful or not.
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/RegFirebaseCode.PNG)
 
+_**Login:**_
 
-Login:
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseLoginCode.PNG)
+
 We will be using FirebaseAuth signIn method to check if the user exist or not.
 If Task is Successful, we will be Login to HomeActivity. Else, error message will be thrown.
 
 **Registering a New User with Firebase:**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseRegUI.png)
 
 **Once Registration is done…**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseRegSuccessful.PNG)
 
 **If user already exists…**
 ***
  
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseUserAlreadyExist.PNG)
 
 **Data in Firebase Console…**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseRegDataUI.PNG)
 
 **Now, we will try to Login with the Registered User,**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseLoggingInDialog.png)
 
 **After Successful Login,**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseSuccessfulLogin.PNG)
 
 **If Unsuccessful Login,**
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FirebaseInvalidLogin.PNG)
 
 
 ***
@@ -471,12 +470,12 @@ Firstly, Setup for Camera…
 _Adding Permissions for Camera, _
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/CameraPermissions.PNG)
 
 _Home Activity Xml (Part of the code) is shown below,_
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/HomeActivityXml.PNG)
 
 _In this for Take a Picture,we have a OnClick function for which we will have interaction with JAVA_
 ***
@@ -498,7 +497,7 @@ Now, into Watson API part where we gonna use this image to show in UI and use it
 
 We should generate API key first using Watson Visual Recognition
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonVisionAppKeyGen.PNG)
 
 API key is added in ‘strings.xml’
 
@@ -506,15 +505,17 @@ API key is added in ‘strings.xml’
 `<string name="watson_api_key">6c1238ee9b590598c213c40a5fb69634ed7d87af</string>`
 
 
-This key will be used in JAVA. Adding Required JARs in gradle.app
+_This key will be used in JAVA. Adding Required JARs in gradle.app_
+***
 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonJars.PNG)
 
 _Into Coding now_
 ***
 
 _First we will Instantiate the Required class (VisualRecognition) in our case._
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonCodeInitilization.PNG)
 
 Now we need to show the Image on UI and get the visual recognition details
 
@@ -531,7 +532,7 @@ Using above code to get the BitMap and File once the Picture is Take.BitMap is s
 _Below is the main code to fetch the Visual Recognition Details:_
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonVisualRecognitionMainCode.png)
 
 Passing the Image to classify method in code to fetch the details from Image.
 “ImageClassification” works on multiple images at a time, as we are currently working only on 1 Image,we will be using “.get(0)”
@@ -543,29 +544,32 @@ _**Running the HomeActivity in Android Smartphone gave below outputs:**_
 
 _After logging in --> On Click of ‘Take a Picture’ -->_
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonAccessToCamera.jpg)
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonAccessToStorage.jpg)
 
 
 _Taking Picture after allowing Access -->_
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonPictureTaken.jpg)
 
 _On Click of ‘Ok’ --> Image taken is read by Watson Visual Recognition and details of the Image are showed as below._
 ***
 
-![]()
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/WatsonVisualOutput.jpg)
 
 ***
 TASK 3: Others
 ***
 
-1) Created all the activities properly with proper backgrounds and Validations.
-2) Used Firebase Authentication, Watson Visual Recognition API, Camera access..
+1) Created all the activities properly with proper backgrounds and Validations
+2) Used Firebase Authentication, Watson Visual Recognition API, Camera access
 3) Transitions are properly present between:
-Login -> Register page
-Register -> Login Page
-Login -> Home Page
-HomePage -> Login Page [Using LOGOUT button]
+
+`Login -> Register page`
+`Register -> Login Page`
+`Login -> Home Page`
+`HomePage -> Login Page [Using LOGOUT button]`
 
 
 Bibliography: https://developers.facebook.com/docs/facebook-login/android
