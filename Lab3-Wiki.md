@@ -567,8 +567,11 @@ TASK 3: Others
 3) Transitions are properly present between:
 
 `Login -> Register page`
+
 `Register -> Login Page`
+
 `Login -> Home Page`
+
 `HomePage -> Login Page [Using LOGOUT button]`
 
 
