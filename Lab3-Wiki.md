@@ -206,7 +206,7 @@ _We need to add our facebook_appId, facebook login protocol scheme in our applic
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddInStringsXml.PNG)
 
 
-_Adding below JAR in gradle.app,_
+Adding below JAR in gradle.app,
 ***
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/FacebookAddGradleProjectJar.PNG)
