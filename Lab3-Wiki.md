@@ -53,7 +53,7 @@ Copied a Image from Local and pasted in “drawable” folder and used that in a
 
 `android:background="@drawable/loginscreenbackground"`
 
-b) Now, adding a Text to UI to say it’s a Login Screen using Different Attributes i.e. gravity ‘center’ for Center Alignment of Text, adding color to Text, TextStyle to make text bold,Italic.
+**b) Now, adding a Text to UI to say it’s a Login Screen using Different Attributes i.e. gravity ‘center’ for Center Alignment of Text, adding color to Text, TextStyle to make text bold,Italic.**
 
 `<TextView`
     `android:id="@+id/textView"`
@@ -69,107 +69,111 @@ b) Now, adding a Text to UI to say it’s a Login Screen using Different Attribu
     `android:textSize="20sp"`
     `android:textStyle="bold|italic" />`
 
-c)	Added Input fields for Username and Password like below,
+**c) Added Input fields for Username and Password like below,**
 
-<EditText
-    android:id="@+id/loginusername"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_alignEnd="@+id/textView"
-    android:layout_below="@+id/textView"
-    android:layout_marginTop="80dp"
-    android:ems="10"
-    android:inputType="textPersonName"
-    android:background="@android:color/background_light"
-    android:hint="Email Address"/>
+`<EditText`
+    `android:id="@+id/loginusername"`
+    `android:layout_width="wrap_content"`
+    `android:layout_height="wrap_content"`
+    `android:layout_alignEnd="@+id/textView"`
+    `android:layout_below="@+id/textView"`
+    `android:layout_marginTop="80dp"`
+    `android:ems="10"`
+    `android:inputType="textPersonName"`
+    `android:background="@android:color/background_light"`
+    `android:hint="Email Address"/>`
 
-<EditText
-    android:id="@+id/loginpassword"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_alignStart="@+id/loginusername"
-    android:layout_below="@+id/loginusername"
-    android:layout_marginTop="28dp"
-    android:background="@android:color/background_light"
-    android:ems="10"
-    android:hint="Password"
-    android:inputType="textPassword" />
+`<EditText`
+    `android:id="@+id/loginpassword"`
+    `android:layout_width="wrap_content"`
+    `android:layout_height="wrap_content"`
+    `android:layout_alignStart="@+id/loginusername"`
+    `android:layout_below="@+id/loginusername"`
+    `android:layout_marginTop="28dp"`
+    `android:background="@android:color/background_light"`
+    `android:ems="10"`
+    `android:hint="Password"`
+    `android:inputType="textPassword" />`
 
-d)	Now creating Image Assets for Username and Password Textboxes by 
-Right Click on ‘drawable’ folder  New  Image Asset  Select ‘Action Bar and Tab Icons’ under ‘Icon Type’ dropdown  Click on ‘Clip Art’ Image  [Set Padding to 15%]
+**d) Now creating Image Assets for Username and Password Textboxes by **
+_Right Click on ‘drawable’ folder --> New --> Image Asset --> Select ‘Action Bar and Tab Icons’ under ‘Icon Type’ dropdown --> Click on ‘Clip Art’ Image  [Set Padding to 15%]_
 
 Then we can search for Required images and add them which will be created under drawable folder.
 Adding them to username, password by using below code.
-android:drawableLeft="@drawable/user_email"
-android:drawableLeft="@drawable/user_password"
+
+`android:drawableLeft="@drawable/user_email"`
+`android:drawableLeft="@drawable/user_password"`
 
 
-e)	Adding a LOGIN button now,
+**e) Adding a LOGIN button now,**
 
-<Button
-    android:id="@+id/login"
-    style="@android:style/Widget.Material.Button.Colored"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_below="@+id/loginpassword"
-    android:layout_centerHorizontal="true"
-    android:layout_marginTop="28dp"
-    android:text="Login"
-    android:textColor="@android:color/background_dark"
-    android:textSize="14sp" />
+`<Button`
+    `android:id="@+id/login"`
+    `style="@android:style/Widget.Material.Button.Colored"`
+    `android:layout_width="wrap_content"`
+    `android:layout_height="wrap_content"`
+    `android:layout_below="@+id/loginpassword"`
+    `android:layout_centerHorizontal="true"`
+    `android:layout_marginTop="28dp"`
+    `android:text="Login"`
+    `android:textColor="@android:color/background_dark"`
+    `android:textSize="14sp" />`
 
 Now, UI will look like below:
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/LoginUIUntilButton.PNG)
 
-f)	Now, We will create a Register Button, with some text infront of the button.
+**f) Now, We will create a Register Button, with some text infront of the button.**
 
-<TextView
-    android:id="@+id/registrationtext"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_alignParentStart="true"
-    android:layout_below="@+id/login"
-    android:layout_marginStart="28dp"
-    android:layout_marginTop="70dp"
-    android:gravity="center"
-    android:text="Haven't Registered Yet ?"
-    android:textColor="?attr/colorBackgroundFloating"
-    android:textSize="16sp"
-    android:textStyle="bold" />
+`<TextView`
+    `android:id="@+id/registrationtext"`
+    `android:layout_width="wrap_content"`
+    `android:layout_height="wrap_content"`
+    `android:layout_alignParentStart="true"`
+    `android:layout_below="@+id/login"`
+    `android:layout_marginStart="28dp"`
+    `android:layout_marginTop="70dp"`
+    `android:gravity="center"`
+    `android:text="Haven't Registered Yet ?"`
+    `android:textColor="?attr/colorBackgroundFloating"`
+    `android:textSize="16sp"`
+    `android:textStyle="bold" />`
 
-<Button
-    android:id="@+id/registerbutton"
-    style="@android:style/Widget.Holo.Button"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_alignBaseline="@+id/registrationtext"
-    android:layout_alignBottom="@+id/registrationtext"
-    android:layout_alignEnd="@+id/loginpassword"
-    android:text="Register"
-    android:textColor="@android:color/holo_orange_dark"
-    android:textSize="15sp"
-    android:textStyle="bold" />
+`<Button`
+    `android:id="@+id/registerbutton"`
+    `style="@android:style/Widget.Holo.Button"`
+    `android:layout_width="wrap_content"`
+    `android:layout_height="wrap_content"`
+    `android:layout_alignBaseline="@+id/registrationtext"`
+    `android:layout_alignBottom="@+id/registrationtext"`
+    `android:layout_alignEnd="@+id/loginpassword"`
+    `android:text="Register"`
+    `android:textColor="@android:color/holo_orange_dark"`
+    `android:textSize="15sp"`
+    `android:textStyle="bold" />`
 
+**g) Added a message text which is Invsible, & this text will come from JAVA layer (If any errors in Login) and will be displayed in UI.**
 
-
-g)	Added a message text which is Invsible, & this text will come from JAVA layer (If any errors in Login) and will be displayed in UI.
 UI:
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/LoginUIFinal.PNG)
+
  
-h)	Added a ‘OnClick’ functionality for ‘Login’ button, which will call JAVA layer and few basic validations are done here for now.
+**h) Added a ‘OnClick’ functionality for ‘Login’ button, which will call JAVA layer and few basic validations are done here for now.**
 
-Firstly, adding below line of code for Importing commonlangs jar:
+Firstly, adding below line of code for Importing commonlangs jar which I will be using in Code for String Empty check using "StringUtils":
 
-compile 'org.apache.commons:commons-lang3:3.6'
+`compile 'org.apache.commons:commons-lang3:3.6'`
 
 JAVA Code:
- 
+
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/BasicValidationsLoginScreen.PNG)
 
 Error Scenario in Emulator if Login is clicked with Empty Fields:
 
- 
+![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-3%20Assignment/Documentation/LoginEmptyErrorRunningInEmulator.PNG)
 
-i)	Now adding “Facebook” SignIn using Oauth 2.0
+i) Now adding “Facebook” SignIn using Oauth 2.0
 Reference: https://developers.facebook.com/ 
 LogIn to the above site, Created a Application and we need to select a Platform to which we will use this FaceBook login,
 
