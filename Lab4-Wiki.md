@@ -28,24 +28,24 @@ For this Lab Assignment we are going to create a ionic Application which have be
 
 
 ***
-                                 **Lab-4 (Ionic)**
+**Lab-4 (Ionic)**
 ***
 
 
-1)	Login and Registration Screens:
+_1)	Login and Registration Screens:_
 Login and Registration Screens are developed using Ionic.
 Created a Project:
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/IonicProjectCreation.PNG)
  
 
-2)	Created Login, Register Pages using Below commands:
+_2)	Created Login, Register Pages using Below commands:_
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/IonicLoginRegisterGeneratedPages.PNG)
 
 
 
-3)	Into Configuration:
+_3)	Into Configuration:_
 As we have created 2 new pages, and we should have LoginPage as root page, so made below change in “app.component.ts” to do that,
 
 rootPage:any = LoginPage;
@@ -66,7 +66,7 @@ entryComponents: [
 
 That’s all for the configuration.
 
-4)	Into Coding:
+_4)	Into Coding:_
 Created a Login UI which will look like below:
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginUI.PNG)
