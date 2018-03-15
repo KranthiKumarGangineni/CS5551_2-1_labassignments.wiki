@@ -8,7 +8,7 @@ Team Member 1 Mail Id: kgh68@mail.umkc.edu
 
 Team Member 1 Class Id : 6
 
-Team Member 1 Contribution: 
+Team Member 1 Contribution: Login and Register Pages, Kairos & Google Translate API, Karma Jasmine, Yslow
 
 Team Member 2 : Linga Sai Yuvesh Venketa Kotiala
 
@@ -16,7 +16,7 @@ Team Member 2 Mail Id: lkbqc@mail.umkc.edu
 
 Team Member 2 Class Id : 14
 
-Team Member 2 Contribution: 
+Team Member 2 Contribution: Login Page, Kairos Api, Karma Jasmine, Deployment.
 
 Lab 4 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab4-Wiki 
 
