@@ -18,7 +18,7 @@ Team Member 2 Class Id : 14
 
 Team Member 2 Contribution: 
 
-Lab3 Wiki: 
+Lab 4 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab4-Wiki 
 
 For this Lab Assignment we are going to create a ionic Application which have below Features.
  In this lab, we will be creating 3 Screen i.e.. Login, Registration, Main Screen.
@@ -99,7 +99,7 @@ If Invalid Credentials are given, again we will be giving an Alert saying Invali
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginInvalidCredentials.PNG)
  
-On Register Button Click:
+**On Register Button Click:**
 
 register(){
   this.navCtrl.push(RegisterPage);
@@ -112,29 +112,29 @@ We will be navigating to RegisterPage which will look like below:
 Same CSS which are used in Login Page are re-used here as well.
 As used above, we will be Importing ViewChild and using those we will be fetching the textbox fields of Register Page.
 
-Html Code Snippet:
+**Html Code Snippet:**
 
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUICode.PNG)
 
-Type Script Code:
+**Type Script Code:**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUITsCode.PNG) 
 
-Validations:
+**Validations:**
 
 Fields Empty  Check if all the fields are empty or Not.
 
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUIFieldsEmpty.PNG)
 
-Passwords Mismatch: If there is a mismatch between password and Confirm Password.
+**Passwords Mismatch:** If there is a mismatch between password and Confirm Password.
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUIPasswordError.PNG)
  
-Successful Registration  We will be using LocalStorage to set the Items of ‘emailId’ and ‘password’ and a Alert is given on Successful Registration.
+**Successful Registration**  We will be using LocalStorage to set the Items of ‘emailId’ and ‘password’ and a Alert is given on Successful Registration.
 
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUISuccessful.PNG)
 
-Plugins
+**Plugins**
 
 Added Cordova Camera Plugin like below,
 
@@ -142,7 +142,7 @@ Added Cordova Camera Plugin like below,
 
 The Camera plugin will be used in our Project (Smart Shopping)
 
-** Home Page
+**Home Page**
 
 Created a HomePage (MainPage) like below:
 
@@ -152,13 +152,13 @@ Created a HomePage (MainPage) like below:
 Now, we will be having two Services used.. where we gonna use Camera plugin to capture a Picture and use that picture to pass to Kairos API which will analyze and send us the Data.
 & Using that data we will be using Google Translate API for text to Speech Conversion.
 
-a)	Registered for Kairos:
+a)	**Registered for Kairos:**
  
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/KairosApi.PNG)
 
 We will be using above API keys in our Ionic App.
 
-**Main UI:
+**Main UI:**
 
 As seen in Login Type Script, we will be validating if user passed Valid Login Credentials and If Successful MainPage will be displayed which will look like below:
 
@@ -166,11 +166,11 @@ As seen in Login Type Script, we will be validating if user passed Valid Login C
  
 On Click of ‘Take Picture’ button, we will be using Camera Plugin like below which we will be using to show Image on UI:
 
-Html Code Snippet:
+**Html Code Snippet:**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/MainUICode.PNG) 
 
-Type Script Code:
+**Type Script Code:**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/MainTsCode.PNG)
 
@@ -211,16 +211,16 @@ https://kairos.docs.apiary.io/#reference/face-recognition/detect/post?console=1
 
 & Data will be sent to Html where we will iterating JSON to get the Required Fields for this Application i.e.. Age and Gender.
 
-Valid Face Detection:
+**Valid Face Detection:**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/MainUIFaceDetection.PNG)
  
-If No Faces Found 
+**If No Faces Found**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/MainUINoFacesFound.PNG)
  
 
-Google Translate API:
+**Google Translate API:**
 2nd Mashup service is Google Text to Speech API where we will be able to listen to the content of the Face Analysis done by Kairos.
 
 <audio controls>
@@ -234,32 +234,32 @@ In UI, it will look like above.
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/GoogleTranslate.PNG)
 
-DEPLOYMENT
+**DEPLOYMENT**
 
 Deployment is done into IOS using Ionic DevApp, All Form Screenshots above are in Ionic DevApp only.
 
-YSlow Performance
+**YSlow Performance**
 
 Performance is analyzed using YSlow like below. First, added an Extension ‘Yslow’ in Chrome.
 
-For Login Page 
+**For Login Page** 
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/YSlowLogin.PNG)
 
  
 
-Yslow Registration 
+**Yslow Registration** 
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/YSlowReg.PNG)
 
  
 
-YSlow Main UI 
+**YSlow Main UI** 
 
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/YSlowMainUI.PNG)
 
 
-TESTING
+**TESTING**
 3 Unit Test Cases are writer like below and ran using Karma Jasmine,
 
  
