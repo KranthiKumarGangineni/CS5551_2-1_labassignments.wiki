@@ -22,6 +22,7 @@ Lab 4 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wi
 
 For this Lab Assignment we are going to create a ionic Application which have below Features.
  In this lab, we will be creating 3 Screen i.e.. Login, Registration, Main Screen.
+
  1.Login/Registration using Firebase Authentication.
 
  2.In Main Screen we will have mashup of 2 web services.
