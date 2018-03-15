@@ -23,8 +23,12 @@ Lab 4 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wi
 For this Lab Assignment we are going to create a ionic Application which have below Features.
  In this lab, we will be creating 3 Screen i.e.. Login, Registration, Main Screen.
  1.Login/Registration using Firebase Authentication.
- 2.In Main Screen we will have mashup of 2 web services;
+
+ 2.In Main Screen we will have mashup of 2 web services.
+
  3.We will use Yslow to analyze the performance and a Camera Plugin which our team-2 will be using in our Project.
+
+ 4. Using Karma Jasmine for Testing.
 
 
 ***
@@ -122,7 +126,7 @@ As used above, we will be Importing ViewChild and using those we will be fetchin
 
 **Validations:**
 
-Fields Empty  Check if all the fields are empty or Not.
+**Fields Empty --> Check if all the fields are empty or Not.**
 
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/RegUIFieldsEmpty.PNG)
 
@@ -181,29 +185,29 @@ On Click of take picture we will be allowing User to take a Picture and will be 
 
 On Click of Face Analysis, Kairos Face API will be called like below,
 
-getFaceAnalysis(base64Image){
-  // Adding Header Fields for Kairos POST Request
-  let header = new Headers();
-  header.append('Content-Type','application/json');
-  header.append('app_id' ,'5c47b40a');
-  header.append('app_key','2ae69b733e7951a5dc84b4c6740b11ad');
-  // Setting Body JSON
-  let body = {'image' : base64Image, 'selector' : 'ROLL'};
-  this.http.post('http://api.kairos.com/detect',body, {headers : header}).map(res => res.json()).subscribe(data =>
-  {
-    console.log(data);
-    this.imagesArray = data.images;
-    this.errorArray = data.Errors;
-  }, error => {
-    let alert = this.alertCtrl.create({
-      title: 'Failure',
-      subTitle: error,
-      buttons: ['OK']
-    });
-    alert.present();
-    console.log(error);// Error getting the data
-  });
-}
+`getFaceAnalysis(base64Image){`
+  `// Adding Header Fields for Kairos POST Request`
+  `let header = new Headers();`
+  `header.append('Content-Type','application/json');`
+  `header.append('app_id' ,'5c47b40a');`
+  `header.append('app_key','2ae69b733e7951a5dc84b4c6740b11ad');`
+  `// Setting Body JSON`
+  `let body = {'image' : base64Image, 'selector' : 'ROLL'};`
+  `this.http.post('http://api.kairos.com/detect',body, {headers : header}).map(res => res.json()).subscribe(data =>`
+  `{`
+    `console.log(data);`
+    `this.imagesArray = data.images;`
+    `this.errorArray = data.Errors;`
+  `}, error => {`
+    `let alert = this.alertCtrl.create({`
+      `title: 'Failure',`
+      `subTitle: error,`
+      `buttons: ['OK']`
+    `});`
+    `alert.present();`
+    `console.log(error);// Error getting the data`
+  `});`
+`}`
 
 
 This is a POST request, so setting all the required headers, Body fields as said in Kairos documentation.
@@ -260,8 +264,17 @@ Performance is analyzed using YSlow like below. First, added an Extension ‘Ysl
 
 
 **TESTING**
-3 Unit Test Cases are writer like below and ran using Karma Jasmine,
 
- 
+Installed Karma Jasmine using Tutorial-6 reference.
+3 Unit Test Cases are written and ran using Karma Jasmine,
+
+a) To Check if both Username and password empty.
+
+b) To check if username is empty.
+
+c) To check if Password is empty.
+
+**Testing Snippet:**
+
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/Testcase.PNG)
 
