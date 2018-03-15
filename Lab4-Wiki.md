@@ -71,18 +71,18 @@ Created a Login UI which will look like below:
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginUI.PNG)
  
-Html Code Snippet:
+**Html Code Snippet:**
 
 ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginHtmlCode.PNG)
  
 
 Created 2 Textbox fields, and 2 button fields using above code.
 
-CSS used:
+**CSS used:**
 Css is added for the ionic elements to make UI look good.
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginCss.PNG)
 
-Type Script Code on Login Click:
+**Type Script Code on Login Click:**
  ![](https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/blob/master/Lab-4%20Assignment/Documentation/LoginUITsCode.PNG)
 
 First, we will be importing “ViewChild” like below:
