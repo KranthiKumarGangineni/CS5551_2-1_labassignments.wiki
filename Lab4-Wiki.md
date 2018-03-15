@@ -28,7 +28,7 @@ For this Lab Assignment we are going to create a ionic Application which have be
 
 
 ***
-** Lab-4 (Ionic) **
+**Lab-4 (Ionic)**
 ***
 
 
