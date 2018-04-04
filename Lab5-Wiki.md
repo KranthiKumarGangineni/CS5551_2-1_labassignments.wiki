@@ -24,7 +24,7 @@ For this Lab Assignment we are going to create a ionic Application which have be
 
 
 ***
-**Lab-5 **
+**Lab-5**
 ***
 
 **1)	Login and Registration page**
