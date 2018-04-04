@@ -8,19 +8,14 @@ Team Member 1 Mail Id: kgh68@mail.umkc.edu
 
 Team Member 1 Class Id : 6
 
-Team Member 1 Contribution: Login and Register Pages, Kairos & Google Translate API, Karma Jasmine, Yslow
-
 Team Member 2 : Linga Sai Yuvesh Venketa Kotiala
 
 Team Member 2 Mail Id: lkbqc@mail.umkc.edu
 
 Team Member 2 Class Id : 14
 
-Team Member 2 Contribution: Login Page, Kairos Api, Karma Jasmine, Deployment.
 
-Lab 4 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab5-Wiki
-
-For this Lab Assignment we are going to create a ionic Application which have below Features. In this lab, we will be creating 3 Screen i.e.. Login, Registration, Main Screen.
+Lab 5 Wiki:https://github.com/KranthiKumarGangineni/CS5551_2-1_labassignments/wiki/Lab5-Wiki
 
 
 ***
